@@ -1,0 +1,24 @@
+{
+  "raw_rows": 340249,
+  "duplicate_order_rows_removed": 3702,
+  "exact_duplicate_rows": 1133,
+  "utc_timestamp_rows": 102224,
+  "raw_test_rows": 917,
+  "test_rows_removed_after_dedup": 900,
+  "rows_after_dedup_and_test_exclusion": 335647,
+  "delivered_orders_all_weeks": 316981,
+  "delivered_orders_since_launch": 173726,
+  "refund_rows": 10005,
+  "refund_rows_linked_to_original_delivered_order": 10005,
+  "unmapped_city_rows": 0,
+  "night_enabled_stores": 16,
+  "nights_in_launch_window": 56,
+  "store_nights_charged": 896,
+  "fixed_night_store_cost_inr": 2060800.0,
+  "experiment_difference_orders_per_user": 0.0965766746539306,
+  "experiment_difference_95pct_ci": [
+    0.06696001601422703,
+    0.12619333329363416
+  ],
+  "experiment_welch_p_value": 1.6609750493178342e-10
+}

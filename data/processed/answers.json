@@ -1,0 +1,116 @@
+{
+  "1": {
+    "answer": 316981,
+    "unit": "delivered orders",
+    "note": "After order_id deduplication and test-order exclusion; all 16 weeks."
+  },
+  "2": {
+    "answer": {
+      "Bengaluru": 33414085.66,
+      "Mumbai": 30336352.51,
+      "Gurugram": 17685961.18,
+      "Hyderabad": 17450187.12
+    },
+    "unit": "INR net GMV",
+    "note": "Since launch; refunds linked to original order city."
+  },
+  "3": {
+    "answer": 16.89,
+    "unit": "%",
+    "note": "29343 night orders / 173726 delivered orders since launch."
+  },
+  "4": {
+    "answer": {
+      "night": 475.08,
+      "day": 575.3
+    },
+    "unit": "INR AOV (GMV)",
+    "note": "Delivered orders since launch."
+  },
+  "5": {
+    "answer": {
+      "night": 80.31,
+      "day": 66.58
+    },
+    "unit": "% on time",
+    "note": "Delivered within promised minutes."
+  },
+  "6": {
+    "answer": {
+      "night": -21.52,
+      "day": 97.17
+    },
+    "unit": "INR contribution margin/order",
+    "note": "Night includes all 896 enabled store-nights, including zero-order nights; day excludes night store fixed costs."
+  },
+  "7": {
+    "answer": "Hyderabad",
+    "unit": "city",
+    "note": "Night contribution margin/order by city: {'Bengaluru': -1.77, 'Gurugram': -50.65, 'Hyderabad': -52.14, 'Mumbai': -9.41}"
+  },
+  "8": {
+    "answer": 85.72,
+    "unit": "%",
+    "note": "7687 of 8968 night customers placed 2+ night orders."
+  },
+  "9": {
+    "answer": {
+      "night": 2.72,
+      "day": 1.81
+    },
+    "unit": "% of GMV refunded",
+    "note": "Refunds attributed to original delivered order time band."
+  },
+  "10": {
+    "answer": 3702,
+    "unit": "duplicate rows removed",
+    "note": "1133 were exact full-row duplicates; additional repeated order IDs were also removed by order_id."
+  },
+  "11": {
+    "answer": 102224,
+    "unit": "raw rows with UTC Z suffix",
+    "note": "Converted to IST before time-band classification."
+  },
+  "12": {
+    "answer": {
+      "free_delivery_orders_per_assigned_user": 0.7467,
+      "control_orders_per_assigned_user": 0.6501,
+      "lift_pct": 14.85,
+      "difference_orders_per_user": 0.0966,
+      "difference_95pct_ci": [
+        0.067,
+        0.1262
+      ],
+      "welch_p_value": 1.6609750493178342e-10
+    },
+    "unit": "night delivered orders per assigned user; % lift",
+    "note": {
+      "user_metrics": {
+        "control": {
+          "assigned_users": 20902,
+          "night_orders": 13589,
+          "orders_per_user": 0.6501291742416994,
+          "users_with_night_order": 4426
+        },
+        "free_delivery": {
+          "assigned_users": 21098,
+          "night_orders": 15754,
+          "orders_per_user": 0.74670584889563,
+          "users_with_night_order": 4542
+        }
+      },
+      "order_economics": {
+        "control": {
+          "night_order_aov": 474.54,
+          "night_order_cm_per_order": -8.31,
+          "night_order_net_revenue": 126.99
+        },
+        "free_delivery": {
+          "night_order_aov": 475.54,
+          "night_order_cm_per_order": -32.91,
+          "night_order_net_revenue": 102.26
+        }
+      }
+    }
+  }
+}
